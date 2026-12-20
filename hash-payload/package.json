@@ -1,0 +1,19 @@
+{
+  "name": "hash-payload",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learning project: HMAC payload signing for requests (Next.js frontend + Express backend, no database)",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup-env.mjs",
+    "dev": "concurrently -n server,web -c blue,magenta \"npm run dev -w server\" \"npm run dev -w web\"",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

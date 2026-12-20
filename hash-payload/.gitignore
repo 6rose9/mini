@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# next.js
+web/.next/
+web/out/
+
+# env — secrets must never be committed
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# misc
+.DS_Store
+*.tsbuildinfo
